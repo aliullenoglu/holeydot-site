@@ -1,0 +1,18 @@
+:root { --ink: #3b2430; --soft: #6d5560; --page: #fff6ea; --card: #fffdf8; --line: #ecdcc6; --link: #a8430b; }
+@media (prefers-color-scheme: dark) {
+  :root { --ink: #fdeedd; --soft: #cdb9ae; --page: #2a1826; --card: #372231; --line: #543a4b; --link: #ffac78; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page); color: var(--ink);
+       font: 18px/1.6 ui-rounded, "SF Pro Rounded", system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 40px 20px 64px; }
+header { display: flex; align-items: center; gap: 16px; margin-bottom: 28px; }
+header img { width: 72px; height: 72px; border-radius: 16px; }
+h1 { font-size: 32px; line-height: 1.15; margin: 0; }
+h2 { font-size: 21px; line-height: 1.3; margin: 34px 0 6px; }
+p, ul { margin: 8px 0; }
+ul { padding-left: 22px; }
+a { color: var(--link); }
+.soft { color: var(--soft); margin: 4px 0 0; }
+.contact { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px 20px; margin: 20px 0; }
+footer { margin-top: 44px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--soft); font-size: 16px; }
